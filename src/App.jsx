@@ -19,6 +19,19 @@ import OpenHashingVisualizer from './pages/algorithms/OpenHashingVisualizer';
 import ClosedHashingVisualizer from './pages/algorithms/ClosedHashingVisualizer';
 import RecursionVisualizer from './pages/algorithms/RecursionVisualizer';
 import PolishNotationVisualizer from './pages/algorithms/PolishNotationVisualizer';
+import HeapSortVisualizer from './pages/algorithms/HeapSortVisualizer';
+import BFSVisualizer from './pages/algorithms/BFSVisualizer';
+import DFSVisualizer from './pages/algorithms/DFSVisualizer';
+import BellmanFordVisualizer from './pages/algorithms/BellmanFordVisualizer';
+import AVLTreeVisualizer from './pages/algorithms/AVLTreeVisualizer';
+import Comparisons from './pages/Comparisons';
+import AdvancedLinkedListVisualizer from './pages/algorithms/AdvancedLinkedListVisualizer';
+import HashingConceptsVisualizer from './pages/algorithms/HashingConceptsVisualizer';
+import TreeTraversalVisualizer from './pages/algorithms/TreeTraversalVisualizer';
+import BSTVisualizer from './pages/algorithms/BSTVisualizer';
+import DijkstraVisualizer from './pages/algorithms/DijkstraVisualizer';
+import MSTVisualizer from './pages/algorithms/MSTVisualizer';
+import TopologicalSortVisualizer from './pages/algorithms/TopologicalSortVisualizer';
 
 function App() {
   return (
@@ -27,6 +40,7 @@ function App() {
       <main className="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/comparisons" element={<Comparisons />} />
           <Route path="/searching/linear" element={<LinearSearchVisualizer />} />
           <Route path="/searching/binary" element={<BinarySearchVisualizer />} />
 
@@ -36,6 +50,7 @@ function App() {
           <Route path="/sorting/merge" element={<MergeSortVisualizer />} />
           <Route path="/sorting/counting" element={<CountingSortVisualizer />} />
           <Route path="/sorting/radix" element={<RadixSortVisualizer />} />
+          <Route path="/sorting/heap" element={<HeapSortVisualizer />} />
 
           <Route path="/stack" element={<StackVisualizer />} />
           <Route path="/queue/linear" element={<QueueVisualizer />} />
@@ -43,9 +58,22 @@ function App() {
           <Route path="/linked-list/singly" element={<SinglyLinkedListVisualizer />} />
           <Route path="/linked-list/doubly" element={<DoublyLinkedListVisualizer />} />
           <Route path="/linked-list/circular" element={<CircularLinkedListVisualizer />} />
+          <Route path="/linked-list/advanced" element={<AdvancedLinkedListVisualizer />} />
+
+          <Route path="/trees/avl" element={<AVLTreeVisualizer />} />
+          <Route path="/trees/bst" element={<BSTVisualizer />} />
+          <Route path="/trees/traversals" element={<TreeTraversalVisualizer />} />
 
           <Route path="/hashing/open" element={<OpenHashingVisualizer />} />
           <Route path="/hashing/closed" element={<ClosedHashingVisualizer />} />
+          <Route path="/hashing/concepts" element={<HashingConceptsVisualizer />} />
+
+          <Route path="/graphs/bfs" element={<BFSVisualizer />} />
+          <Route path="/graphs/dfs" element={<DFSVisualizer />} />
+          <Route path="/graphs/bellman-ford" element={<BellmanFordVisualizer />} />
+          <Route path="/graphs/dijkstra" element={<DijkstraVisualizer />} />
+          <Route path="/graphs/mst" element={<MSTVisualizer />} />
+          <Route path="/graphs/topological" element={<TopologicalSortVisualizer />} />
 
           <Route path="/recursion" element={<RecursionVisualizer />} />
           <Route path="/polish-notation" element={<PolishNotationVisualizer />} />

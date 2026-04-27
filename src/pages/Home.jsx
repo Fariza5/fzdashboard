@@ -14,6 +14,16 @@ const Home = () => {
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '24px', marginTop: '40px', textAlign: 'left' }}>
 
+          {/* Comparisons */}
+          <div className="glass-panel" style={{ padding: '24px' }}>
+            <h3 style={{ color: 'var(--success)', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              Insights
+            </h3>
+            <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <li><Link to="/comparisons" className="home-link">Algorithm Comparisons</Link></li>
+            </ul>
+          </div>
+
           {/* Searching */}
           <div className="glass-panel" style={{ padding: '24px' }}>
             <h3 style={{ color: 'var(--primary)', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -37,6 +47,7 @@ const Home = () => {
               <li><Link to="/sorting/merge" className="home-link">Merge Sort</Link></li>
               <li><Link to="/sorting/counting" className="home-link">Counting Sort</Link></li>
               <li><Link to="/sorting/radix" className="home-link">Radix Sort</Link></li>
+              <li><Link to="/sorting/heap" className="home-link">Heap Sort</Link></li>
             </ul>
           </div>
 
@@ -61,6 +72,19 @@ const Home = () => {
               <li><Link to="/linked-list/singly" className="home-link">Singly Linked List</Link></li>
               <li><Link to="/linked-list/doubly" className="home-link">Doubly Linked List</Link></li>
               <li><Link to="/linked-list/circular" className="home-link">Circular Linked List</Link></li>
+              <li><Link to="/linked-list/advanced" className="home-link">Advanced Operations (Reverse/Cycle)</Link></li>
+            </ul>
+          </div>
+
+          {/* Trees */}
+          <div className="glass-panel" style={{ padding: '24px' }}>
+            <h3 style={{ color: 'var(--success)', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              Trees
+            </h3>
+            <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <li><Link to="/trees/avl" className="home-link">AVL Tree Balancing</Link></li>
+              <li><Link to="/trees/bst" className="home-link">Binary Search Tree</Link></li>
+              <li><Link to="/trees/traversals" className="home-link">Tree Traversals</Link></li>
             </ul>
           </div>
 
@@ -72,6 +96,22 @@ const Home = () => {
             <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
               <li><Link to="/hashing/open" className="home-link">Open Hashing (Chaining)</Link></li>
               <li><Link to="/hashing/closed" className="home-link">Closed Hashing (Probing)</Link></li>
+              <li><Link to="/hashing/concepts" className="home-link">Load Factor & Rehashing</Link></li>
+            </ul>
+          </div>
+
+          {/* Graphs */}
+          <div className="glass-panel" style={{ padding: '24px' }}>
+            <h3 style={{ color: 'var(--primary)', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              Graphs
+            </h3>
+            <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <li><Link to="/graphs/bfs" className="home-link">Breadth-First Search (BFS)</Link></li>
+              <li><Link to="/graphs/dfs" className="home-link">Depth-First Search (DFS)</Link></li>
+              <li><Link to="/graphs/bellman-ford" className="home-link">Bellman-Ford Algorithm</Link></li>
+              <li><Link to="/graphs/dijkstra" className="home-link">Dijkstra's Algorithm</Link></li>
+              <li><Link to="/graphs/mst" className="home-link">Minimum Spanning Tree</Link></li>
+              <li><Link to="/graphs/topological" className="home-link">Topological Sort</Link></li>
             </ul>
           </div>
 
